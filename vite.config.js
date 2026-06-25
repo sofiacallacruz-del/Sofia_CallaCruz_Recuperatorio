@@ -5,4 +5,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   base: '/Sofia_CallaCruz_Recuperatorio/', 
+  build: {
+    outDir:`docs`
+  }
 })
